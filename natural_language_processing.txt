@@ -1,0 +1,5 @@
+Natural Language Processing, or NLP, is all about teaching computers to understand and work with human language. Think of it as bridging the gap between how we communicate and how machines process information.
+
+It’s the magic behind many things you use every day: your phone’s voice assistant that answers questions, the spell-check in your documents, the spam filter that keeps junk out of your inbox, and online translation tools. NLP helps computers make sense of words, sentences, and even the tone or intent behind them.
+
+In simple terms, it allows machines to read, interpret, and respond to what we say or write. This makes technology much easier and more intuitive for everyone, letting us interact with digital devices using our natural language instead of complex codes.

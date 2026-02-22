@@ -1,0 +1,5 @@
+Agentic AI refers to artificial intelligence systems designed to act on their own initiative to achieve specific goals. Unlike simpler AI that merely follows direct commands, an agentic AI can understand a high-level objective, then independently plan, execute, and monitor a series of steps to accomplish it.
+
+Think of it like a smart assistant that doesn't just wait for your instructions. Instead, if you ask it to "organize a trip," it could research destinations, book flights and hotels, and even manage cancellations or re-bookings due to delays, all without you micromanaging each step. It observes its environment, makes decisions, learns from outcomes, and adapts its strategy.
+
+These proactive AI systems aim to handle complex, multi-step tasks autonomously. They are built to be self-driven, capable of adapting to new information and unexpected challenges. This evolution toward more independent AI promises to transform various industries, making AI a more versatile and integrated tool in our world.

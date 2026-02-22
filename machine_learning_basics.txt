@@ -1,0 +1,7 @@
+Machine Learning: Teaching Computers to Learn
+
+Machine Learning (ML) is essentially about teaching computers to learn from data, much like people learn from experience. Instead of giving a computer detailed, step-by-step instructions for every possible scenario, we feed it large amounts of information – like examples, numbers, or pictures.
+
+The computer then uses special programs, called algorithms, to analyze this data and find hidden patterns or relationships. Once it understands these patterns, it can make predictions, classify new information, or even make decisions on its own. For instance, if you show an ML model thousands of cat pictures, it learns what a cat looks like. Then, when it sees a new image, it can tell you if it's a cat or not.
+
+This technology powers many things we use daily: personalized recommendations on streaming services, spam filters in your email, or even how your phone recognizes faces. It's a powerful way for machines to adapt, improve, and solve complex problems by learning from the world around them.

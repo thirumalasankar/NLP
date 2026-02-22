@@ -1,0 +1,5 @@
+Imagine computers that don't just follow rules but can actually create new things – that's Generative AI. Instead of simply processing information, it designs fresh content like unique images, music, or even stories. It learns from existing data to understand patterns and then generates entirely new outputs that never existed before.
+
+A prime example of Generative AI in action are Large Language Models (LLMs). These powerful AI systems are trained on massive amounts of text data from the internet. This training allows them to understand human language, answer complex questions, summarize long documents, translate languages, and even write creative text like articles or poems. Think of them as incredibly advanced text generators and communicators.
+
+Together, Generative AI and LLMs are transforming how we interact with technology, making it possible for machines to assist us in creative and communicative tasks in unprecedented ways.

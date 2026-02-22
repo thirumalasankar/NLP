@@ -1,0 +1,5 @@
+The Data Science workflow is a step-by-step journey to turn raw information into smart insights. It begins with clearly defining the problem you want to solve – figuring out the right question to ask. Next, you gather all the relevant information, like collecting pieces of a puzzle.
+
+This raw data then needs a good clean-up. You fix errors, remove duplicates, and organize everything so it's ready to be used. Once clean, you explore the data, looking for patterns and understanding what the numbers are telling you. This helps reveal hidden truths.
+
+With these insights, you build a model – essentially a smart tool designed to predict outcomes or make decisions. You then rigorously test this model to ensure it's accurate and reliable. Finally, the working model is put into action, providing real-world value. But the process doesn't end there; you continuously monitor and refine the model to ensure it remains effective and relevant over time. This systematic approach transforms data into powerful knowledge.

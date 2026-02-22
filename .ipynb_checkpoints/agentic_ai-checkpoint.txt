@@ -1,0 +1,5 @@
+Agentic AI represents a smarter kind of artificial intelligence. Unlike traditional AI that simply executes specific commands, Agentic AI can understand a larger goal and then actively figure out the best steps to achieve it. Think of it as a super-smart assistant that doesn't wait for you to spell out every detail, but instead plans, makes decisions, and takes action on its own.
+
+Imagine asking it to "organize a birthday party." An Agentic AI wouldn't just search for "party supplies." It would understand the goal, then independently plan guest lists, find venues, order catering, and send invitations, all while adjusting to new information.
+
+This AI is designed to be more self-sufficient and proactive. It can set its own sub-goals, monitor progress, and adapt its approach to reach a desired outcome. Ultimately, Agentic AI aims to make technology a more intelligent, goal-driven partner, simplifying complex tasks and making our digital interactions far more seamless and effective.
